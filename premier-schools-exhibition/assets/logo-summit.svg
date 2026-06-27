@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <rect width="200" height="60" fill="none"/>
+  <path d="M25,12 L42,42 L8,42 Z" fill="#0A192F" stroke="#D4AF37" stroke-width="2"/>
+  <polygon points="25,12 30,22 20,22" fill="#D4AF37"/>
+  <circle cx="25" cy="28" r="3" fill="#D4AF37"/>
+  <text x="55" y="30" font-family="'Inter', sans-serif" font-weight="700" font-size="16" fill="#0A192F">SUMMIT PREP</text>
+  <text x="55" y="44" font-family="'Inter', sans-serif" font-weight="500" font-size="10" fill="#64748B" letter-spacing="1">INTERNATIONAL</text>
+</svg>

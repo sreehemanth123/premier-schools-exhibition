@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <rect width="200" height="60" fill="none"/>
+  <circle cx="25" cy="30" r="18" fill="#0A192F" stroke="#D4AF37" stroke-width="2"/>
+  <polygon points="25,18 32,32 18,32" fill="#D4AF37"/>
+  <polygon points="25,24 30,35 20,35" fill="#D4AF37"/>
+  <rect x="23" y="35" width="4" height="6" fill="#D4AF37"/>
+  <text x="55" y="30" font-family="'Inter', sans-serif" font-weight="700" font-size="16" fill="#0A192F">PINECREST</text>
+  <text x="55" y="44" font-family="'Inter', sans-serif" font-weight="500" font-size="10" fill="#64748B" letter-spacing="1">INT'L SCHOOL</text>
+</svg>
