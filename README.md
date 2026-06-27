@@ -4,17 +4,6 @@ A premium, pixel-perfect, responsive, and fully accessible (WCAG 2.2 AA complian
 
 ---
 
-## 🎨 Visual Previews
-
-### 1. Elite Campus Showcase
-![Premier Boarding School Campus](assets/hero-1.jpg)
-
-### 2. Academic & Curriculum Comparison
-![Academic Excellence Library](assets/hero-2.jpg)
-
-### 3. One-on-One Admissions Counseling
-![Admissions Exhibition Hall](assets/hero-3.jpg)
-
 ---
 
 ## 🚀 Key Features
