@@ -4,8 +4,6 @@ A premium, pixel-perfect, responsive, and fully accessible (WCAG 2.2 AA complian
 
 ---
 
----
-
 ## 🚀 Key Features
 
 *   **Dual-Axis Hero Slider**: A split-screen showcase transitioning text horizontally and images vertically. Fully supports mouse-hover pause, keyboard arrow keys, an autoplay toggle button, and dual-axis touch-swipe gestures (up/down/left/right).
